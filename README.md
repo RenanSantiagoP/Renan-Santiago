@@ -1,6 +1,5 @@
 <br clear="both">
 
-<img align="right" height="225" src="https://i.pinimg.com/originals/3b/87/79/3b8779744151dec2be76eb3c6e75f89f.gif"  />
 <h3 align="left">👩‍💻 About Me</h3>
 <p align="left">🙂Renan Santiago Pimentel<br>📍 Anápolis-GO<br>👷 Working at Universidade Evangélica de Goiás<br>🤓 Studying Software Engineering<br></p>
 <div align="left">
